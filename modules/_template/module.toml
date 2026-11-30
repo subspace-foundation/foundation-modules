@@ -1,0 +1,20 @@
+# Copy this folder to modules/<short-name>/ and fill in every field.
+
+name = "short-name"                 # same as the folder name
+summary = "One line: what it does for a player or an operator."
+kind = "client"                     # client | server | site | assets | tool
+status = "experimental"             # idea | experimental | stable | retired
+license = "GPL-2.0-only"            # must be compatible with whatever the code came from
+
+# Where it came from, and who to ask about it
+origin-game = "dare-zone"           # the game repo it was extracted from
+authors = ["Dare"]
+
+# What it needs in order to work. Be specific.
+works-with = [
+  "dare-client @ <commit>",         # or "nullspace-based client", "SubspaceServer", ...
+]
+
+# Settings the adopting game can (or must) provide
+[settings]
+# example_setting = { default = "10", description = "What it controls" }
