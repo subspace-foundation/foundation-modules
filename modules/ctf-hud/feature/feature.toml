@@ -1,0 +1,22 @@
+id = "foundation.ctf-hud"
+version = "1.1.0"
+name = "CTF HUD"
+summary = "The HUD for capture the flag, in three layouts an arena's owner can pick: classic, minimal and big score."
+license = "GPL-2.0-or-later"
+authors = ["Open SubSpace contributors"]
+pack = { id = "foundation.ctf-hud", version = "1.1.0", sha256 = "e31e627cc4c7a647c809886062f864e85d70d371c319152efa685d651656484d" }
+
+[requires]
+client_api = ">=0.14"
+
+[uses]
+scope = ["arena", "zone"]
+
+# The pack's layout is a choice of the zone's, or of the arena's owner: one of the pack's [[layout]] ids.
+[pack_settings.layout]
+type = "choice"
+from = "layouts"
+
+# An arena's owner may install it in their own arena and pick any of its layouts.
+[owner.settings]
+layout = {}

@@ -1,0 +1,19 @@
+name = "ctf-hud"
+summary = "The capture-the-flag HUD as a client pack, in three layouts a zone or an arena's owner picks: classic, minimal and big score."
+kind = "client"
+status = "experimental"
+license = "GPL-2.0-or-later"        # the art, sounds and decoding come from oss-client's GPL example
+
+# Where it came from, and who to ask about it
+origin-game = "oss-client"          # examples/ctf-hud @ 16d21a31206c3150b244193c17faa4531c64742a
+authors = ["Open SubSpace contributors"]
+
+works-with = [
+  "a client with Lua pack API 2; pack settings (lua-client-api 0.14.0) to pick a layout",
+  "a zone module that sends game-hud 0.2.0 messages for its flags (oss-server's ctf module)",
+  "a zone that writes feature.layout (pack-settings 0.2.0) to offer the layouts",
+]
+
+# The zone's choice, from the bundle's [pack_settings.layout]
+[settings]
+"feature.layout" = { default = "classic", description = "Which layout to draw: classic, minimal or big-score. Anything else, or none, is classic." }
