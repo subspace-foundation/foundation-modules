@@ -10,6 +10,6 @@ Shared, self-contained features for SubSpace zones and clients, extracted from o
 
 | Module | Kind | From | Status | Summary |
 |---|---|---|---|---|
-| _none yet_ | | | | |
+| [ctf-hud](modules/ctf-hud/) | client | oss-client | experimental | The capture-the-flag HUD as a pack, in three layouts a zone or arena owner picks: classic, minimal, big score. |
 
 Keep this table in sync when you add, rename or retire a module.
